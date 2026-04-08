@@ -8,7 +8,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![PyPI](https://img.shields.io/pypi/v/malayalam-nlp-toolkit?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/malayalam-nlp-toolkit/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-00d4aa?style=for-the-badge)](LICENSE)
+[![License: Proprietary](https://img.shields.io/badge/License-MIT-00d4aa?style=for-the-badge)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/razinahmed/malayalam-nlp-toolkit?style=for-the-badge&logo=github)](https://github.com/razinahmed/malayalam-nlp-toolkit/stargazers)
 [![Downloads](https://img.shields.io/pypi/dm/malayalam-nlp-toolkit?style=for-the-badge&color=blue)](https://pypi.org/project/malayalam-nlp-toolkit/)
 
