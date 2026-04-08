@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "malayalam-nlp-toolkit"
+version = "0.1.0"
+description = "A comprehensive NLP toolkit for Malayalam language processing"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "Razin Ahmed", email = "razinahmed@users.noreply.github.com"},
+]
+keywords = [
+    "malayalam", "nlp", "tokenizer", "stemmer", "pos-tagger",
+    "ner", "sentiment-analysis", "dravidian", "indian-languages",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+dependencies = [
+    "torch>=2.0",
+    "transformers>=4.30",
+    "spacy>=3.5",
+    "fastapi>=0.100",
+    "uvicorn>=0.22",
+    "numpy>=1.24",
+    "pandas>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/razinahmed/malayalam-nlp-toolkit"
+Repository = "https://github.com/razinahmed/malayalam-nlp-toolkit"
+Issues = "https://github.com/razinahmed/malayalam-nlp-toolkit/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[tool.black]
+line-length = 88
+target-version = ["py38"]
+
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
